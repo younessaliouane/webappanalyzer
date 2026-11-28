@@ -1306,6 +1306,25 @@
     "saas": true,
     "website": "https://upscribe.net"
   },
+  "Upsell.studio": {
+    "cats": [
+      6
+    ],
+    "description": "Upsell.studio is an ecommerce platform for cash-on-delivery stores in Morocco, with online stores built by AI and orders confirmed on WhatsApp.",
+    "headers": {
+      "x-upsell-platform": "^Upsell\\.studio$"
+    },
+    "icon": "Upsell.studio.svg",
+    "meta": {
+      "generator": "^Upsell\\.studio$"
+    },
+    "pricing": [
+      "recurring",
+      "low"
+    ],
+    "saas": true,
+    "website": "https://upsell.studio"
+  },
   "UpSellit": {
     "cats": [
       98
